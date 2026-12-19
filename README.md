@@ -1,8 +1,8 @@
 # Besiege Multiplayer Text to Speech
 
-<img src="MultiplayerTTS/Resources/Thumbnail.png" alt="thumbnail" width="200" align="right">
+<img src="MultiplayerTTS/Resources/Thumbnail.png" alt="Besiege Multiplayer Text to Speech mod logo" width="200" align="right">
 
-Multiplayer chat, read aloud out of the speaker's own machine, in
+Multiplayer chat, read aloud out of the speaker's own machine, a mod for
 [Besiege](https://store.steampowered.com/app/346010/Besiege/).
 
 Everyone gets their own voice, derived from their name, so you can tell who is
