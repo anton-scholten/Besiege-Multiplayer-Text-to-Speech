@@ -15,6 +15,8 @@ Moonbase Alpha's markup because that markup *is* DECtalk's.
 (Workshop item `2913469777`) required for UI.
 Without it the mod still loads and still reads chat aloud; every setting stays reachable from the `tts` console command.
 
+**[Subscribe on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3794766362)**
+
 <br clear="right">
 
 ## Install
